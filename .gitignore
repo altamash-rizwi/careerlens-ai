@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Temporary / user files (never commit uploaded resumes)
+*.tmp
+temp_uploads/
+uploaded_resumes/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

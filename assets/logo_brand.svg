@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 44" width="228" height="44" fill="none">
+  <rect width="228" height="44" rx="10" fill="#4F46E5"/>
+  <circle cx="22" cy="21" r="10" stroke="#FFFFFF" stroke-width="2.8"/>
+  <path d="M29.5 28.5L36 35" stroke="#C7D2FE" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M17.5 21.5L20.5 24.5L26.5 18" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="27.5" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2">CareerLens AI</text>
+</svg>
